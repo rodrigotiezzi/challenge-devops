@@ -1,0 +1,1 @@
+az group create --name rg-clyvo --location canadacentral && az vm create --resource-group rg-clyvo --name vm-docker --location canadacentral --image Canonical:0001-com-ubuntu-server-jammy:22_04-lts:latest --size Standard_D2s_v4 --vnet-name vnet-linux --nsg nsgsr-linux --authentication-type password --admin-username admrodrigo --admin-password Manurodrigo2025%
